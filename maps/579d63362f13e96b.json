@@ -1,0 +1,203 @@
+{
+  "id": "https://annotations.allmaps.org/maps/579d63362f13e96b",
+  "type": "Annotation",
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "created": "2026-11-30T03:42:14.175Z",
+  "modified": "2026-11-30T03:42:14.175Z",
+  "motivation": "georeferencing",
+  "target": {
+    "type": "SpecificResource",
+    "source": {
+      "id": "https://rosetta.slv.vic.gov.au/iiif/2/IE7038440:FL21366519.jpg",
+      "type": "ImageService2",
+      "height": 4630,
+      "width": 7000,
+      "partOf": [
+        {
+          "id": "https://rosetta.slv.vic.gov.au/delivery/iiif/presentation/2.1/IE7038440/canvas/FL21366519",
+          "type": "Canvas",
+          "label": {
+            "none": [
+              "Map 1"
+            ]
+          },
+          "partOf": [
+            {
+              "id": "https://rosetta.slv.vic.gov.au/delivery/iiif/presentation/2.1/IE7038440/manifest",
+              "type": "Manifest",
+              "label": {
+                "none": [
+                  "Australia Port Jackson."
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "provider": [
+        {
+          "label": {
+            "none": [
+              "State Library Victoria"
+            ]
+          },
+          "homepage": [
+            {
+              "id": "https://www.slv.vic.gov.au/search-discover"
+            }
+          ]
+        }
+      ]
+    },
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg width=\"7000\" height=\"4630\"><polygon points=\"240,182 252,4495 6794,4482 6770,159\" /></svg>"
+    }
+  },
+  "body": {
+    "type": "FeatureCollection",
+    "transformation": {
+      "type": "polynomial",
+      "options": {
+        "order": 1
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            5494,
+            590
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            151.30747201858395,
+            -33.80708228962621
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            4213,
+            1235
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            151.26588942318313,
+            -33.823500093329116
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            451,
+            1951
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            151.144469858746,
+            -33.84402937595627
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            3945,
+            2489
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            151.2571170122248,
+            -33.8576409502
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            4557,
+            4040
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            151.27624857269404,
+            -33.89860367772461
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            4668,
+            1575
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            151.28035242600384,
+            -33.83318528566545
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            1856,
+            2289
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            151.19039056990675,
+            -33.85171630310304
+          ]
+        }
+      }
+    ],
+    "_allmaps": {
+      "id": "https://annotations.allmaps.org/maps/579d63362f13e96b",
+      "version": "https://annotations.allmaps.org/maps/579d63362f13e96b@4bad9de7ff8a7e79",
+      "image": {
+        "id": "https://annotations.allmaps.org/images/55602fc7286899de",
+        "version": "https://annotations.allmaps.org/images/55602fc7286899de@e097d3b0248b8249",
+        "canvases": [
+          {
+            "id": "https://annotations.allmaps.org/canvases/3cf5247ecd1670ac",
+            "manifests": [
+              {
+                "id": "https://annotations.allmaps.org/manifests/064486ad4bc5c09f"
+              }
+            ]
+          }
+        ]
+      },
+      "scale": 0.337643,
+      "area": 247562701.5
+    }
+  }
+}

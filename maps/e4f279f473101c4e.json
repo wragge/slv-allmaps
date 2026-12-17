@@ -2,11 +2,12 @@
   "id": "https://annotations.allmaps.org/maps/e4f279f473101c4e",
   "type": "Annotation",
   "@context": [
+    "https://schemas.allmaps.org/annotation-metadata/1/context.json",
     "http://iiif.io/api/extension/georef/1/context.json",
     "http://iiif.io/api/presentation/3/context.json"
   ],
-  "created": "2026-09-24T09:58:00.507Z",
-  "modified": "2026-09-24T09:58:00.507Z",
+  "created": "2026-12-17T08:16:52.808Z",
+  "modified": "2026-12-17T08:16:52.808Z",
   "motivation": "georeferencing",
   "target": {
     "type": "SpecificResource",
@@ -54,7 +55,7 @@
     },
     "selector": {
       "type": "SvgSelector",
-      "value": "<svg width=\"7000\" height=\"5331\"><polygon points=\"0,0 0,5331 7000,5331 7000,0\" /></svg>"
+      "value": "<svg width=\"7000\" height=\"5331\"><polygon points=\"434,625 450,4422 450,4430 6485,4428 6497,616\" /></svg>"
     }
   },
   "body": {
@@ -149,10 +150,10 @@
     ],
     "_allmaps": {
       "id": "https://annotations.allmaps.org/maps/e4f279f473101c4e",
-      "version": "https://annotations.allmaps.org/maps/e4f279f473101c4e@9b860a709ac2140c",
+      "version": "https://annotations.allmaps.org/maps/e4f279f473101c4e@4bc0a1873c476a41",
       "image": {
         "id": "https://annotations.allmaps.org/images/5d0f867b908f35d8",
-        "version": "https://annotations.allmaps.org/images/5d0f867b908f35d8@e277f22387d6f266",
+        "version": "https://annotations.allmaps.org/images/5d0f867b908f35d8@b84dbab07fef76ee",
         "canvases": [
           {
             "id": "https://annotations.allmaps.org/canvases/85731d67344ebfb6",
@@ -164,8 +165,12 @@
           }
         ]
       },
-      "scale": 0.137987,
-      "area": 1959890719.34
+      "analysis": {
+        "errors": [],
+        "warnings": []
+      },
+      "scale": 0.13797,
+      "area": 1210225064.04
     }
   }
 }

@@ -2,11 +2,12 @@
   "id": "https://annotations.allmaps.org/maps/37c3c63a41904632",
   "type": "Annotation",
   "@context": [
+    "https://schemas.allmaps.org/annotation-metadata/1/context.json",
     "http://iiif.io/api/extension/georef/1/context.json",
     "http://iiif.io/api/presentation/3/context.json"
   ],
-  "created": "2026-03-19T04:19:14.246Z",
-  "modified": "2026-03-19T04:19:14.246Z",
+  "created": "2026-12-28T01:34:41.188Z",
+  "modified": "2026-12-28T01:34:41.188Z",
   "motivation": "georeferencing",
   "target": {
     "type": "SpecificResource",
@@ -39,7 +40,6 @@
       ],
       "provider": [
         {
-          "type": "Organization",
           "label": {
             "none": [
               "State Library Victoria"
@@ -55,7 +55,7 @@
     },
     "selector": {
       "type": "SvgSelector",
-      "value": "<svg width=\"7000\" height=\"4796\"><polygon points=\"126,148 138,4674 6865,4708 6868,172\" /></svg>"
+      "value": "<svg width=\"7000\" height=\"4796\"><polygon points=\"126,148 127,4697 6865,4708 6868,172\" /></svg>"
     }
   },
   "body": {
@@ -109,6 +109,22 @@
           "coordinates": [
             141.6240933482262,
             -38.405884736534084
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            6478,
+            2799
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            149.92682704535412,
+            -36.94210493290461
           ]
         }
       },
@@ -221,6 +237,22 @@
           "coordinates": [
             142.86304275064612,
             -37.69983920351435
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            6222,
+            1150
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            149.41665893285085,
+            -35.035344057315356
           ]
         }
       },
@@ -356,6 +388,22 @@
         "type": "Feature",
         "properties": {
           "resourceCoords": [
+            3912,
+            4475
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            146.18838900901534,
+            -38.86776086822597
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
             2040,
             4505
           ]
@@ -451,10 +499,33 @@
     ],
     "_allmaps": {
       "id": "https://annotations.allmaps.org/maps/37c3c63a41904632",
-      "version": "https://annotations.allmaps.org/maps/37c3c63a41904632@c0db3d419cf4b593",
+      "version": "https://annotations.allmaps.org/maps/37c3c63a41904632@069557edce18679f",
       "image": {
         "id": "https://annotations.allmaps.org/images/22dbac5807da0855",
-        "version": "https://annotations.allmaps.org/images/22dbac5807da0855@272ef8535bf877be",
+        "version": "https://annotations.allmaps.org/images/22dbac5807da0855@d34f0d5ea0b19fc1",
+        "thumbnail": [
+          {
+            "id": "https://thumbnails.allmaps.org/22dbac5807da0855/256.webp",
+            "type": "Image",
+            "format": "image/webp",
+            "width": 256,
+            "height": 176
+          },
+          {
+            "id": "https://thumbnails.allmaps.org/22dbac5807da0855/512.webp",
+            "type": "Image",
+            "format": "image/webp",
+            "width": 512,
+            "height": 351
+          },
+          {
+            "id": "https://thumbnails.allmaps.org/22dbac5807da0855/1024.webp",
+            "type": "Image",
+            "format": "image/webp",
+            "width": 1024,
+            "height": 702
+          }
+        ],
         "canvases": [
           {
             "id": "https://annotations.allmaps.org/canvases/4fb4bf26cb0e50c8",
@@ -466,8 +537,30 @@
           }
         ]
       },
-      "scale": 0.007809,
-      "area": 500450370808.85
+      "analysis": {
+        "errors": [],
+        "warnings": []
+      },
+      "prominentColors": [
+        {
+          "rgb": [
+            217,
+            191,
+            149
+          ],
+          "share": 0.934
+        },
+        {
+          "rgb": [
+            173,
+            153,
+            115
+          ],
+          "share": 0.044
+        }
+      ],
+      "scale": 0.007804,
+      "area": 502690847606.62
     }
   }
 }
